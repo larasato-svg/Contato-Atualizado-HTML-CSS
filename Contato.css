@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  height: 100vh;              /* ocupa a tela inteira */
+  display: flex;
+  justify-content: center;    /* centro horizontal */
+  align-items: center;        /* centro vertical */
+  background-color: brown;    /* sua cor */
+}
+
+.container {
+  display: flex;
+  flex-direction: column;     /* deixa um embaixo do outro */
+  gap: 20px;                 /* espaço entre os blocos */
+}
+
+.caixa {
+  width: 400px;
+  height: 150px;
+  background: beige;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+}
+
+.caixa h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.caixa p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  color: gray;
+}
